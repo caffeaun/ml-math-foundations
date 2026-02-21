@@ -1,0 +1,20 @@
+[package]
+name = "ml-math-foundations"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ex1_matmul"
+path = "ex1_matmul_rust.rs"
+
+[[bin]]
+name = "ex2_gradient_descent"
+path = "ex2_gradient_descent_rust.rs"
+
+[[bin]]
+name = "ex3_softmax_crossentropy"
+path = "ex3_softmax_crossentropy_rust.rs"
+
+[[bin]]
+name = "ex4_neural_net"
+path = "ex4_neural_net_rust.rs"
